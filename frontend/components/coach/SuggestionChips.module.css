@@ -1,0 +1,24 @@
+.chips {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 16px;
+}
+.chip {
+  text-align: left;
+  padding: 16px 18px;
+  border: none;
+  border-radius: var(--radius-md);
+  background: rgba(28, 43, 255, 0.06);
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.4;
+  transition: background 0.15s ease;
+}
+.chip:hover:not(:disabled) {
+  background: rgba(28, 43, 255, 0.12);
+}
+.chip:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

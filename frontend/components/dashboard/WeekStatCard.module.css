@@ -1,0 +1,20 @@
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 24px 28px;
+}
+.label {
+  margin: 0 0 12px;
+  color: var(--color-text-muted);
+}
+.value {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+}
+.unit {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--color-text-muted);
+}

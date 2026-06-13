@@ -1,0 +1,28 @@
+.card {
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+  min-height: 110px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.label {
+  margin: 0;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.value {
+  margin: 0;
+  font-size: 1.9rem;
+  font-weight: 700;
+}
+
+.unit {
+  font-size: 0.95rem;
+  font-weight: 400;
+  opacity: 0.9;
+}

@@ -1,0 +1,75 @@
+.main {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: 24px 28px 64px;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 32px;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.profileCard,
+.infoCard {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 28px;
+}
+
+.profileCard {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.avatar {
+  border-radius: var(--radius-md);
+  object-fit: cover;
+}
+
+.name {
+  margin: 0 0 4px;
+  font-size: 1.5rem;
+}
+
+.member {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.infoCard h3 {
+  margin: 0 0 8px;
+  font-size: 1.3rem;
+}
+
+.infoCard hr {
+  border: none;
+  border-top: 1px solid #e2e4f0;
+  margin: 0 0 16px;
+}
+
+.infoCard p {
+  margin: 18px 0;
+  color: var(--color-text-muted);
+}
+
+.statsTitle {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.statsSince {
+  margin: 4px 0 24px;
+  color: var(--color-text-muted);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}

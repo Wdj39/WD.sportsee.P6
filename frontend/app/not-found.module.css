@@ -1,0 +1,39 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 12px;
+  text-align: center;
+  padding: 24px;
+}
+
+.code {
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin: 0;
+}
+
+.title {
+  margin: 0;
+}
+
+.text {
+  color: var(--color-text-muted);
+  max-width: 420px;
+}
+
+.link {
+  margin-top: 12px;
+  padding: 12px 22px;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 600;
+}
+
+.link:hover {
+  background: var(--color-primary-dark);
+}

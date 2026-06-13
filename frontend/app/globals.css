@@ -1,0 +1,66 @@
+/* ---------------------------------------------------------------
+   SportSee — styles de base globaux
+   (palette et tokens issus de la maquette Figma)
+--------------------------------------------------------------- */
+
+:root {
+  /* Couleurs principales */
+  --color-primary: #1c2bff;      /* bleu boutons / cartes */
+  --color-primary-dark: #0a1cd6;
+  --color-accent-red: #fb4f1d;   /* rouge graphiques (BPM, distance) */
+  --color-accent-light: #b8c0ff; /* barres claires / km */
+
+  /* Texte */
+  --color-text: #20253a;
+  --color-text-muted: #6b7280;
+
+  /* Surfaces */
+  --color-bg: #eef0fb;           /* fond général lavande clair */
+  --color-surface: #ffffff;      /* cartes blanches */
+
+  /* Rayons & ombres */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --shadow-card: 0 4px 24px rgba(28, 43, 255, 0.06);
+
+  /* Layout */
+  --content-max-width: 1280px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
